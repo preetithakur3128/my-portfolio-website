@@ -161,4 +161,16 @@ test.describe('Portfolio Website Tests', () => {
     
     console.log('✅ Complete user journey successful');
   });
+  test('Website is responsive on mobile', async ({ page }) => {
+    // Set mobile viewport
+    await page.setViewportSize({ width: 375, height: 667 });
+    
+    await page.goto(BASE_URL);
+    
+    // Check homepage still works on mobile
+    await expect(page.locator('h1')).toContainText('Welcome');
+    await expect(page.locator('.stat-card').first()).toBeVisible();
+    
+    console.log('✅ Website works on mobile viewport');
+  });
 });

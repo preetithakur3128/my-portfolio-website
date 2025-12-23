@@ -1,0 +1,21 @@
+{
+  "name": "my-portfolio-website",
+  "version": "1.0.0",
+  "description": "PT's Portfolio Website - Test Automation Engineer",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000 -o",
+    "test": "npx playwright test"
+  },
+  "keywords": [
+    "portfolio",
+    "test-automation",
+    "playwright"
+  ],
+  "author": "PT",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.3"
+  }
+}
